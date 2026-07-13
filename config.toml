@@ -10,7 +10,8 @@ enableRobotsTXT = true
 [params]
 title = "Sam Machin"
 author = "Sam Machin"
-description = "Product Manager, Hacker, Geek"
+description = "I make things work"
+displayMode = "dark"
 profilePicture = "images/profile.jpg"
 keywords = ""
 favicon = "favicons/"
@@ -24,11 +25,6 @@ mainSections = []
 icon = "fab fa-github"
 title = "GitHub"
 url = "https://github.com/sammachin/"
-
-[[params.socialIcons]]
-icon = "fab fa-twitter"
-title = "twitter"
-url = "https://twitter.com/sammachin"
 
 [[params.socialIcons]]
 icon = "fab fa-linkedin"
@@ -62,4 +58,10 @@ rel = "me"
   weight = 200
   identifier = "posts"
   url = "/posts/"
- 
+
+  [[menu.main]]
+  name = "Bleepie"
+  weight = 400
+  identifier = "bleepie"
+  url = "/bleepie/"
+

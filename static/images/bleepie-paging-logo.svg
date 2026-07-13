@@ -1,0 +1,56 @@
+<svg width="800" height="450" viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cyanMag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00f0ff"/>
+      <stop offset="1" stop-color="#ff00e5"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="glowSoft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- dark background -->
+  <rect width="800" height="450" fill="#0a0a14"/>
+
+  <!-- retro grid -->
+  <g stroke="#1e2233" stroke-width="1">
+    <line x1="0" y1="60" x2="800" y2="60"/>
+    <line x1="0" y1="120" x2="800" y2="120"/>
+    <line x1="0" y1="330" x2="800" y2="330"/>
+    <line x1="0" y1="390" x2="800" y2="390"/>
+  </g>
+
+  <!-- signal waves -->
+  <g fill="none" stroke="#39ff14" stroke-width="6" stroke-linecap="round" filter="url(#glowSoft)" opacity="0.9">
+    <path d="M150 225 q35 -45 70 0"/>
+    <path d="M120 225 q65 -85 130 0"/>
+    <path d="M90 225 q95 -125 190 0"/>
+  </g>
+
+  <!-- pager / beeper icon -->
+  <g filter="url(#glow)">
+    <rect x="150" y="185" width="120" height="80" rx="14" fill="#12162a" stroke="url(#cyanMag)" stroke-width="4"/>
+    <rect x="166" y="200" width="88" height="34" rx="5" fill="#001a1c" stroke="#00f0ff" stroke-width="2"/>
+    <text x="210" y="226" font-family="'Courier New', monospace" font-size="20" font-weight="bold" fill="#39ff14" text-anchor="middle" letter-spacing="2">25337</text>
+    <circle cx="176" cy="250" r="4" fill="#ff00e5"/>
+    <circle cx="196" cy="250" r="4" fill="#00f0ff"/>
+    <circle cx="216" cy="250" r="4" fill="#39ff14"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="300" y="235" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="900" font-style="italic" fill="url(#cyanMag)" filter="url(#glow)" letter-spacing="1">Bleepie</text>
+
+  <!-- subtitle -->
+  <text x="303" y="278" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#39ff14" filter="url(#glowSoft)" letter-spacing="14">PAGING</text>
+</svg>
