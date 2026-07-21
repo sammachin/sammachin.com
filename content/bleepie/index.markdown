@@ -135,3 +135,10 @@ Connect at **115200 baud** and you'll get a human-friendly command prompt. Some 
 - `help` — show the full list of commands
 
 Received pages appear automatically in your terminal as they arrive.
+
+## Source code
+
+Bleepie is open source. The projects live on GitHub:
+
+- **[sammachin/bleepie-fw](https://github.com/sammachin/bleepie-fw)** — the firmware and the Tildagon badge app.
+- **[sammachin/bleepie-hw](https://github.com/sammachin/bleepie-hw)** — the PCB layout.
