@@ -146,4 +146,4 @@ Bleepie is open source. The projects live on GitHub:
 
 ## Want a Bleepie?
 I'm considering another PCB run and a few different options for the level of assembly, fill out this google form to let me know what you'd be interested in.
-(https://docs.google.com/forms/d/e/1FAIpQLSd2g_hLUfKAYB_eCyy3B2bZy0L_4_zsO7PqDt8lfB0IjLFm-w/viewform?usp=publish-editor)
+(https://docs.google.com/forms/d/e/1FAIpQLSd2g_hLUfKAYB_eCyy3B2bZy0L_4_zsO7PqDt8lfB0IjLFm-w/viewform?usp=publish-editor)s
