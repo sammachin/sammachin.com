@@ -1,6 +1,6 @@
 ---
 author: sammachin
-date: 2026-07-13 10:30:22+00:00
+date: 2026-07-26 09:00:00+01:00
 draft: false
 title: Bleepie
 type: page
@@ -11,8 +11,7 @@ url: /bleepie/
 
 Bleepie is a POCSAG/FLEX pager transceiver that plugs into your [Tildagon badge](https://tildagon.badge.emfcamp.org/) as a hexpansion. Once fitted, it lets you send and receive pages to and from other pagers around the site.
 
-This page is a user guide for getting your Bleepie up and running at EMF. You don't need to know anything about the hardware or how it's built to use it.
-
+This page is a user guide for getting your Bleepie up and running. 
 ## Assembly
 
 Assembly is simple: **connect the antenna to the u.FL socket on the back of the hexpansion.** Line the connector up over the socket and push it straight down until it clicks on — then you're ready to slot the hexpansion into your badge.
@@ -31,7 +30,9 @@ Received pages pop up as notifications while the app is open, and the LED blinks
 
 Your inbox of received pages, with unread ones marked. Scroll the list and select a message to read it in full.
 
-Messages are stored on the Bleepie hexpansion itself (up to 50 of them), so they survive the app closing and the badge restarting. There are no timestamps — instead each message shows how many seconds ago it was received, counting up for as long as Bleepie stays powered. Once Bleepie is powered off, that count is lost, so afterwards a message simply shows as **stored** rather than a time.
+Messages are stored on the Bleepie hexpansion itself (up to 50 of them), so they survive the app closing and the badge restarting. 
+As of 1.2.0 Bleepie will attempt to set its own internal clock from the Badge when it first starts up, Provided you have the correct time set or WiFi so it can get NTP.
+Messages are then stored with the timestamp they were received, any messages on todays date will just show the time, older messages show the date and time.
 
 ### Send Page
 
@@ -46,6 +47,7 @@ Every Bleepie has its own **default RIC** — a unique number baked into the dev
 ### Phonebook
 
 Save people's RICs as named contacts so you don't have to remember the numbers. Unlike your messages, the phonebook is stored on the badge itself rather than on the Bleepie hexpansion.
+You can also add your own preset messages from this screen to be sent in the Send Page view.
 
 ### Settings
 
@@ -86,9 +88,9 @@ Bleepie comes preconfigured for EMF, so you normally won't need to touch these �
 - **LED** — the brightness of the status LED.
 - **Buzzer** — turns the beep on received pages on or off.
 
-## Frequency and paging at EMF
+## Frequency and power
 
-At EMF the default settings are:
+The default settings are:
 
 - **Frequency:** 433.900 MHz
 - **Maximum power:** 10 dBm
@@ -107,17 +109,10 @@ The Bleepie firmware deliberately locks transmission to a small set of bands so 
 
 The radio inside Bleepie is capable of far more than the firmware lets you use — it can transmit anywhere from **137 to 512 MHz** and up to **22 dBm**. Reaching those extra ranges would require a jailbreak of the firmware, and transmitting outside the bands and power limits above may well be illegal where you are, so it's on you to know the rules.
 
-As for whether such a jailbreak exists — I can neither confirm nor deny it.
+As for whether such a jailbreak exists — I can neither confirm nor deny it, but you might want to look at the readme for the firmware to discover more!
 
 You can send a page to **any RIC** — that's the address of the pager you want to reach. Ask people for their RIC (or save it in your phonebook), then send away.
 
-There are a number of **digipeaters** dotted around the site. These pick up your pages and re-broadcast them, so your messages reach across the whole festival even if the other pager is out of direct range.
-
-## The Bleepie paging bureau
-
-You can also call the **Bleepie paging bureau** and speak to a virtual operator on **25337**.
-
-Call that number and you'll be asked to enter the RIC number you want to page, and then you'll be connected to the operator who'll help you get your message through.
 
 ## USB mode (no badge required)
 
@@ -144,6 +139,17 @@ Bleepie is open source. The projects live on GitHub:
 - **[sammachin/bleepie-hw](https://github.com/sammachin/bleepie-hw)** — the PCB layout.
 
 
+## Firmware Updates
+
+The bleepie firmware (which includes the badge app) can be updated via the USB board,
+- Connect the FPC cable between the board and your bleepie then holding down the boot button plug it into USB.
+- You should see a RPI-RP2 removable storage device appear on your desktop.
+- Get the new firmware from the [Releases Page](https://github.com/sammachin/bleepie-fw/releases) you want the .uf2 file
+- Drag this file onto the removable storage, Once copied it should automatically unmount the storage.
+- Remove the USB and insert Bleepie back into your badge,
+- You can check the version number from the bottom of the Settings screen in the Bleepie app.
+
+
 ## Want a Bleepie?
-I'm considering another PCB run and a few different options for the level of assembly, fill out this google form to let me know what you'd be interested in.
+I'm doing another PCB run and a few different options for the level of assembly, fill out this google form to let me know what you'd be interested in.
 (https://docs.google.com/forms/d/e/1FAIpQLSd2g_hLUfKAYB_eCyy3B2bZy0L_4_zsO7PqDt8lfB0IjLFm-w/viewform?usp=publish-editor)s
