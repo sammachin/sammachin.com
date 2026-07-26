@@ -65,3 +65,9 @@ rel = "me"
   identifier = "bleepie"
   url = "/bleepie/"
 
+  [[menu.main]]
+  name = "BleepieAPRS"
+  weight = 500
+  identifier = "bleepieaprs"
+  url = "/bleepieaprs/"
+
