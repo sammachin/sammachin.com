@@ -1,7 +1,6 @@
 ---
 author: sammachin
 date: 2026-12-10 00:00:00+00:00
-draft: true
 title: E-paper dashboards with Node-RED, OpenDisplay and an Inky Frame
 type: post
 url: /posts/nodered-opendisplay-inky/

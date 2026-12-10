@@ -9,3 +9,4 @@ hugo.darwin
 !.hugo/version
 .DS_Store
 themes/anatole
+.claude/launch.json
