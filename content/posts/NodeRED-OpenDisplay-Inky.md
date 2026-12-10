@@ -9,6 +9,7 @@ tags:
 - node-red
 - e-paper
 - opendisplay
+---
 
 A couple of years ago I bought a Pimoroni Inky Frame with the idea of using it as a dashboard display for Node-RED. It's been lying around more or less unused ever since.
 
